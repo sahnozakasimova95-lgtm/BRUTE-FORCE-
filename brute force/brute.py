@@ -36,9 +36,9 @@
 # else:
     # print('xato')
 
-while True:
-    p = 12345678
-    a = int(input("parol"))
-    if a == p:
-        print('rsotan ham chiqmoqchimisiz:HA/YOQ')
-        b = str
+# while True:
+#     p = 12345678
+#     a = int(input("parol"))
+#     if a == p:
+#         print('rsotan ham chiqmoqchimisiz:HA/YOQ')
+#         b = str
